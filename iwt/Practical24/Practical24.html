@@ -1,0 +1,297 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>EduConnect - College Website</title> 
+<!-- Bootstrap CSS --> 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrapmin.css" 
+         rel="stylesheet"> 
+ 
+    <!-- Custom CSS --> 
+    <link rel="stylesheet" href="style.css"> 
+</head> 
+<body> 
+<!-- Navbar --> 
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top"> 
+    <div class="container"> 
+ 
+        <a class="navbar-brand fw-bold" href="#home"> 
+            EduConnect 
+        </a> 
+ 
+        <button class="navbar-toggler" type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#navbarMenu" 
+                aria-controls="navbarMenu" 
+                aria-expanded="false" 
+                aria-label="Toggle navigation"> 
+            <span class="navbar-toggler-icon"></span> 
+        </button> 
+ 
+        <div class="collapse navbar-collapse" id="navbarMenu"> 
+          <ul class="navbar-nav ms-auto"> 
+                <li class="nav-item"> 
+                    <a class="nav-link" href="#home">Home</a> 
+                </li> 
+                <li class="nav-item"> 
+                    <a class="nav-link" href="#about">About</a> 
+                </li> 
+                <li class="nav-item"> 
+                    <a class="nav-link" href="#courses">Courses</a> 
+                </li> 
+                <li class="nav-item"> 
+                    <a class="nav-link" href="#facilities">Facilities</a> 
+                </li> 
+                <li class="nav-item"> 
+                    <a class="nav-link" href="#admission">Admission</a> 
+                </li> 
+                <li class="nav-item"> 
+                    <a class="nav-link" href="#contact">Contact</a> 
+                </li> 
+            </ul> 
+        </div> 
+ 
+    </div> 
+</nav> 
+ 
+<!-- Hero Section --> 
+<header class="hero" id="home"> 
+    <div class="container text-center text-white"> 
+        <h1 class="display-4 fw-bold"> 
+            Welcome to EduConnect 
+        </h1> 
+ 
+        <p class="lead"> 
+            Empowering Students Through Quality Education 
+        </p> 
+ 
+        <a href="#courses" class="btn btn-warning btn-lg mt-3"> 
+            Explore Courses 
+        </a> 
+    </div> 
+</header> 
+<!-- About Section --> 
+<section id="about" class="py-5"> 
+    <div class="container"> 
+ 
+        <div class="row align-items-center g-4"> 
+ 
+            <div class="col-md-6"> 
+                <img 
+                   src="https://images.unsplash.com/photo-1562774053-701939374585?w=900" 
+                    class="img-fluid rounded shadow" 
+                    alt="College campus building" 
+                    width="900" 
+                    height="600" 
+                    loading="lazy"> 
+            </div> 
+ 
+            <div class="col-md-6"> 
+                <h2 class="section-title">About Our College</h2><p> 
+                  EduConnect is dedicated to providing quality 
+                    education and developing skills among students. 
+                    We focus on academic excellence, innovation 
+                    and overall personality development. 
+                </p> 
+ 
+                <p> 
+                    Our experienced faculty and modern facilities 
+                    create an excellent learning environment. 
+                </p> 
+ 
+                <a href="#contact" class="btn btn-primary"> 
+                    Know More 
+                </a> 
+            </div> 
+ 
+        </div> 
+    </div> 
+</section> 
+ 
+<!-- Courses Section --> 
+<section id="courses" class="py-5 bg-light"> 
+    <div class="container"> 
+ 
+        <h2 class="text-center section-title mb-4"> 
+            Our Courses 
+        </h2> 
+ 
+        <div class="row g-4"> 
+ 
+            <div class="col-md-4"> 
+                <div class="card h-100 course-card shadow-sm"> 
+                    <div class="card-body text-center"> 
+                        <h3 class="card-title">BCA</h3> 
+                        <p class="card-text"> 
+                            Bachelor of Computer Applications. 
+                            Learn programming, web development 
+                            and computer technology. 
+                        </p> 
+                        <a href="#admission" class="btn btn-primary"> 
+                            Apply Now 
+                        </a> 
+                    </div> 
+                </div> 
+            </div> 
+ 
+            <div class="col-md-4"> 
+                <div class="card h-100 course-card shadow-sm"> 
+                    <div class="card-body text-center"> 
+                        <h3 class="card-title">BBA</h3> 
+                        <p class="card-text"> 
+                            Bachelor of Business Administration. 
+                            Develop management and business skills. 
+                        </p> 
+                        <a href="#admission" class="btn btn-primary"> 
+                            Apply Now 
+                        </a> 
+                    </div> 
+                </div> 
+            </div> 
+ 
+            <div class="col-md-4"> 
+                <div class="card h-100 course-card shadow-sm"> 
+                    <div class="card-body text-center"> 
+                        <h3 class="card-title">B.Tech</h3> 
+                        <p class="card-text"> 
+                            Bachelor of Technology. 
+                            Explore engineering and technical 
+                            innovations. 
+                        </p> 
+                        <a href="#admission" class="btn btn-primary"> 
+                            Apply Now 
+                        </a> 
+                    </div> 
+                </div> 
+            </div> 
+ 
+        </div> 
+    </div> 
+</section> 
+<!-- Facilities Section --> 
+<section id="facilities" class="py-5"> 
+    <div class="container"> 
+ 
+        <h2 class="text-center section-title mb-4"> 
+            Our Facilities 
+        </h2> 
+<div class="row text-center g-4"> 
+ 
+            <div class="col-md-4"> 
+                <div class="facility-box"> 
+                    <h3>📚 Library</h3> 
+                    <p>Well-equipped library with academic resources.</p> 
+                </div> 
+            </div> 
+ 
+            <div class="col-md-4"> 
+                <div class="facility-box"> 
+                    <h3>💻 Computer Lab</h3> 
+                    <p>Modern computer labs for practical learning.</p> 
+                </div> 
+            </div> 
+ 
+            <div class="col-md-4"> 
+                <div class="facility-box"> 
+                    <h3>🏆 Sports</h3> 
+                    <p>Sports facilities for physical development.</p> 
+                </div> 
+            </div> 
+ 
+        </div> 
+    </div> 
+</section> 
+<!-- Admission Section --> 
+<section id="admission" class="py-5 bg-light"> 
+    <div class="container"> 
+ 
+        <h2 class="text-center section-title mb-4"> 
+            Admission Enquiry 
+        </h2> 
+ 
+        <div class="row justify-content-center"> 
+            <div class="col-md-7"> 
+ 
+                <form id="admissionForm" class="p-4 bg-white shadow rounded"> 
+ 
+                    <div class="mb-3"> 
+                        <label for="studentName" class="form-label"> 
+                            Student Name 
+                        </label> 
+                        <input type="text" id="studentName" 
+                               class="form-control" 
+                               placeholder="Enter your name" 
+                               required> 
+                    </div> 
+ 
+                    <div class="mb-3"> 
+                        <label for="email" class="form-label"> 
+                            Email Address 
+                        </label> 
+                        <input type="email" id="email" 
+                               class="form-control" 
+                               placeholder="Enter your email" 
+                               required> 
+                    </div> 
+ 
+                    <div class="mb-3"> 
+                        <label for="course" class="form-label"> 
+                            Select Course 
+                        </label> 
+ 
+                        <select id="course" class="form-select" required> 
+                            <option value="">Choose a course</option> 
+                            <option>BCA</option> 
+                            <option>BBA</option> 
+                            <option>B.Tech</option> 
+                        </select> 
+                    </div> 
+ 
+                    <button type="submit" class="btn btn-primary w-100"> 
+                        Submit Enquiry 
+                    </button> 
+ 
+                    <p id="formMessage" class="mt-3 text-success" 
+                       role="status" aria-live="polite"></p> 
+</form> 
+ 
+            </div> 
+        </div> 
+    </div> 
+</section> 
+<!-- Contact Section --> 
+<section id="contact" class="py-5"> 
+    <div class="container text-center"> 
+ 
+        <h2 class="section-title">Contact Us</h2> 
+ 
+        <p>Email: info@educonnect.edu</p> 
+        <p>Phone: +91 9876543210</p> 
+        <p>Address: New Delhi, India</p> 
+ 
+    </div> 
+</section> 
+<!-- Footer --> 
+<footer class="bg-primary text-white text-center py-3"> 
+    <p class="mb-0"> 
+        © 2026 EduConnect College. All Rights Reserved. 
+    </p> 
+</footer> 
+<!-- Bootstrap JavaScript --> 
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> 
+<!-- Form Demonstration --> 
+<script> 
+    const form = document.getElementById("admissionForm"); 
+ 
+    form.addEventListener("submit", function(event) { 
+        event.preventDefault(); 
+ 
+        document.getElementById("formMessage").textContent = 
+            "Your enquiry has been submitted successfully!"; 
+ 
+        form.reset(); 
+    }); 
+</script> 
+</body> 
+</html> 

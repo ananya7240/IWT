@@ -1,0 +1,26 @@
+/* External CSS */
+
+h2 {
+    font-size: 24px;
+}
+
+h3 {
+    color: purple;
+    font-size: 22px;
+    text-decoration: underline;
+}
+
+.highlight {
+    background-color: lightyellow;
+    padding: 10px;
+    border-left: 4px solid orange;
+}
+
+ul {
+    font-size: 17px;
+    color: darkslategray;
+}
+
+li {
+    margin: 8px;
+}

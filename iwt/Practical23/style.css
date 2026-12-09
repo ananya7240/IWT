@@ -1,0 +1,42 @@
+* { 
+    box-sizing: border-box; 
+} 
+ 
+body { 
+    margin: 0; 
+    font-family: Arial, sans-serif; 
+    text-align: center; 
+} 
+ 
+header, footer { 
+    background: navy; 
+    color: white; 
+    padding: 20px; 
+} 
+ 
+nav { 
+    background: lightgray; 
+    padding: 15px; 
+} 
+ 
+nav a { 
+    margin: 10px; 
+    text-decoration: none; 
+    color: navy; 
+} 
+ 
+main { 
+    padding: 20px; 
+} 
+ 
+img { 
+    max-width: 100%; 
+    height: auto; 
+} 
+ 
+@media (max-width: 600px) { 
+    nav a { 
+        display: block; 
+        margin: 8px; 
+    } 
+} 
